@@ -2,3 +2,4 @@ requests
 tqdm
 pyyaml
 openpyxl
+pip-system-certs
